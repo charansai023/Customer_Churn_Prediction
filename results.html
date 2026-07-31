@@ -52,6 +52,43 @@ background:linear-gradient(90deg,#ff4b2b,#ff416c);
 margin-top:40px;
 }
 
+.suggestions-container{
+margin-top:40px;
+}
+
+.suggestions-subtitle{
+color:#666;
+margin-bottom:15px;
+font-size:14px;
+}
+
+.suggestions-list{
+list-style:none;
+padding:0;
+margin:0;
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+
+.suggestion-card{
+display:flex;
+align-items:flex-start;
+gap:12px;
+background:#f0f4ff;
+border-left:4px solid #2a5298;
+padding:14px 18px;
+border-radius:8px;
+font-size:15px;
+line-height:1.5;
+color:#1e3c72;
+}
+
+.suggestion-icon{
+font-size:18px;
+flex-shrink:0;
+}
+
 </style>
 
 </head>
@@ -77,6 +114,23 @@ margin-top:40px;
 <h3>Feature Importance</h3>
 
 <canvas id="importanceChart"></canvas>
+
+</div>
+
+<div class="suggestions-container">
+
+<h3>Strategic Recommendations</h3>
+
+<p class="suggestions-subtitle">Based on the top churn-driving factors for this customer</p>
+
+<ul class="suggestions-list">
+{% for tip in suggestions %}
+<li class="suggestion-card">
+<span class="suggestion-icon">💡</span>
+<span>{{ tip }}</span>
+</li>
+{% endfor %}
+</ul>
 
 </div>
 
