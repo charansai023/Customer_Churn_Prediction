@@ -317,7 +317,7 @@ This project can be used in:
 
 # Author
 
-**Developer:** *Your Name*
+**Developer:** *Charan Sai*
 
 Bachelor of Computer Applications (BCA)
 
