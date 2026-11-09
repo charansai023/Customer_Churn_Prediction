@@ -319,7 +319,7 @@ This project can be used in:
 
 **Developer:** *Charan Sai*
 
-Bachelor of Computer Applications (BCA)
+Bachelor of Computer Science & Engineering
 
 Machine Learning & Web Development Project
 
@@ -328,5 +328,3 @@ Machine Learning & Web Development Project
 # License
 
 This project is developed for educational and research purposes.
-
-Feel free to modify and extend it for learning or academic projects.
